@@ -1,0 +1,6 @@
+{
+  "name": "EARNLY",
+  "description": "EARNLY — Android-first watch & earn mobile platform with persistent user memory, verified financial workflows, and backend AI orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
